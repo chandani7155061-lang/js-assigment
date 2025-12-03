@@ -1,6 +1,6 @@
         let a = Number(prompt("Enter first number:"));
         let b = Number(prompt("Enter second number:"));
-        let op = prompt("Enter operator:");
+        let op = prompt("Enter operator (+,-,*,/):");
 
         if(op=="+"){
             message=`Sum of ${a} and ${b} is ${a+b}`
@@ -23,4 +23,5 @@
         }
 
         let output=document.getElementById("p");
+
         output.innerText=`${message}`                   
